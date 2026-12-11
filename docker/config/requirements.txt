@@ -62,7 +62,7 @@ kombu==4.6.11
 lazy-object-proxy==1.4.3
 lockfile==0.12.2
 Mako==1.1.4
-Markdown==3.3.4
+Markdown==3.8.1
 MarkupSafe==1.1.1
 marshmallow==3.11.1
 marshmallow-enum==1.5.1
