@@ -33,7 +33,7 @@ cryptography==3.4.7
 defusedxml==0.7.1
 dill==0.3.2
 dnspython==1.16.0
-docutils==0.16
+docutils==0.23.1
 email-validator==1.1.2
 Flask==1.1.2
 Flask-AppBuilder==3.3.0
